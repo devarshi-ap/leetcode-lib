@@ -64,6 +64,7 @@
 | [0287-find-the-duplicate-number](https://github.com/devarshi-ap/leetcode-lib/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/devarshi-ap/leetcode-lib/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0567-permutation-in-string) |
 | [0908-middle-of-the-linked-list](https://github.com/devarshi-ap/leetcode-lib/tree/master/0908-middle-of-the-linked-list) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/devarshi-ap/leetcode-lib/tree/master/1798-max-number-of-k-sum-pairs) |
 | [1894-merge-strings-alternately](https://github.com/devarshi-ap/leetcode-lib/tree/master/1894-merge-strings-alternately) |
@@ -102,6 +103,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/devarshi-ap/leetcode-lib/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/devarshi-ap/leetcode-lib/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/devarshi-ap/leetcode-lib/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0567-permutation-in-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/devarshi-ap/leetcode-lib/tree/master/0645-set-mismatch) |
 | [0940-fruit-into-baskets](https://github.com/devarshi-ap/leetcode-lib/tree/master/0940-fruit-into-baskets) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/devarshi-ap/leetcode-lib/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -156,6 +158,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/devarshi-ap/leetcode-lib/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/devarshi-ap/leetcode-lib/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0567-permutation-in-string) |
 | [1146-greatest-common-divisor-of-strings](https://github.com/devarshi-ap/leetcode-lib/tree/master/1146-greatest-common-divisor-of-strings) |
 | [1894-merge-strings-alternately](https://github.com/devarshi-ap/leetcode-lib/tree/master/1894-merge-strings-alternately) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/devarshi-ap/leetcode-lib/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -185,6 +188,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/devarshi-ap/leetcode-lib/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/devarshi-ap/leetcode-lib/tree/master/0567-permutation-in-string) |
 | [0940-fruit-into-baskets](https://github.com/devarshi-ap/leetcode-lib/tree/master/0940-fruit-into-baskets) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/devarshi-ap/leetcode-lib/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/devarshi-ap/leetcode-lib/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
