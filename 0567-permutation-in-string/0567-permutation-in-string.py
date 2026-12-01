@@ -15,8 +15,8 @@ class Solution:
         if s1_dict == window_dict:
             return True
 
-        l = 0
-        for r in range(len(s1), len(s2)):
+        l, r = 0, len(s1)
+        while r < len(s2):
             # Add new character entering from the right
             window_dict[s2[r]] = window_dict.get(s2[r], 0) + 1
             
@@ -25,6 +25,7 @@ class Solution:
             if window_dict[s2[l]] == 0:
                 del window_dict[s2[l]]
             l += 1
+            r += 1
 
             if s1_dict == window_dict:
                 return True
